@@ -13,6 +13,8 @@ class LogoutController extends Controller
     {
         Auth::logout();
 
+        session()->forget('tenant_id');
+
         return redirect(route('home'));
     }
 }
