@@ -20,6 +20,6 @@ class SetTenantIdInSession
      */
     public function handle(object $event): void
     {
-        dd($event);
+        session()->put('tenant_id',$event->user->tenant_id);
     }
 }
